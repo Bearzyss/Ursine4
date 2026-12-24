@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.ursine.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["MinecraftClientMixin", "KeyboardMixin", "MouseMixin", "InGameHudMixin", "HandledScreenAccessor", "InventoryThemeMixin", "InventoryTextMixin", "GameRendererMixin", "LightmapMixin", "AttackMixin", "TotemMixin", "OverlayAccessor", "BlockOverlayMixin", "SwingMixin", "WaterFogMixin", "WaterOverlayMixin", "CapeMixin", "ItemPhysicsMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
